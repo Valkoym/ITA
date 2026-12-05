@@ -1,0 +1,23 @@
+Variant 15 | OCR | ocr_result.json
+threshold > 0.00: blocks=64, words=73
+threshold > 0.75: blocks=51, words=55
+NER | saved metrics
+Model,Clean,Noisy,PR (%),DeltaScore,Class Drift,ORG clean,ORG noisy
+Babelscape/wikineural-multilingual-ner,0,0,,,0,0,0
+dslim/bert-base-NER,4,5,100.0,-0.0116,0,4,5
+elastic/distilbert-base-cased-finetuned-conll03-english,1,1,100.0,-0.0048,0,1,1
+
+Variant 15 | T=1.0: items=25, JSON total=70, OCR=1400, error=1330
+Variant 15 | T=0.0: items=1470.0, JSON total=1470.0, OCR=1400, error=70.0
+RAG | saved cosine and calculated L2 (not new index)
+1 13 0.1535 0.307 0.693
+2 14 0.2096 0.4192 0.5808
+3 14 0.2181 0.4362 0.5638
+4 12 0.2182 0.4364 0.5636
+5 7 0.2274 0.4548 0.5452
+Конфігурація,Chunk size,Overlap,N,RR (%),Max similarity
+A,300,0,116,-0.13,0.8313
+B,800,150,44,7.47,0.8465
+C,800,400,50,33.99,0.8465
+D,2000,200,18,0.37,0.8465
+
